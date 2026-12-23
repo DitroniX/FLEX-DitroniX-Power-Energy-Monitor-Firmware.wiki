@@ -12,6 +12,12 @@
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/FLEX-DitroniX-Power-Energy-Monitor-Firmware/) · [Discussions](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware/discussions)
+<!-- /ditronix-guide-links -->
+
 **Repository Folders**
 
  - **Code** *(Code examples for Raspberry Pi, Arduino  IDE, PlatformIO, Python etc.)*
