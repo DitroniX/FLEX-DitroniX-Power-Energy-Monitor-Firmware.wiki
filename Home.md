@@ -1,5 +1,3 @@
-[Read the project updates](Updates).
-
 
 ## **Further Information**
 
@@ -15,7 +13,7 @@ Additional information, and other technical details on this project, may be foun
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/FLEX-DitroniX-Power-Energy-Monitor-Firmware/) · [Discussions](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware/discussions)
+[Code docs](https://docs.ditronix.net/code/FLEX-DitroniX-Power-Energy-Monitor-Firmware/) · [Project updates](https://docs.ditronix.net/projects/flex/Updates) · [Discussions](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware/discussions)
 <!-- /ditronix-guide-links -->
 
 **Repository Folders**
